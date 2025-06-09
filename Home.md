@@ -13,10 +13,10 @@ Para facilitar la evaluación de este desafío, les sugiero seguir el orden de l
 3. 👉 [3. Arquitectura](https://github.com/lisandropascuali/twitter-app/wiki/3_Arquitectura)  
    Diagrama de arquitectura, flujos de interacción entre servicios y decisiones técnicas clave.
 
-4. 👉 [4. Iniciar la aplicación](https://github.com/lisandropascuali/twitter-app/wiki/5_Probar-la-aplicaci%C3%B3n)  
+4. 👉 [4. Iniciar la aplicación](https://github.com/lisandropascuali/twitter-app/wiki/4_Iniciar-la-aplicaci%C3%B3n)  
    Pasos para levantar los servicios localmente y ejecutar la aplicación.
 
-5. 👉 [5. Probar la aplicación](https://github.com/lisandropascuali/twitter-app/wiki/Probar-la-aplicación)  
+5. 👉 [5. Probar la aplicación](https://github.com/lisandropascuali/twitter-app/wiki/4_Probar-la-aplicaci%C3%B3n)  
    Tips para hacer las pruebas de los servicios.
 
 6. 👉 [Comentarios para evaluadores](https://github.com/lisandropascuali/twitter-app/wiki/Comentarios-para-evaluadores)  
