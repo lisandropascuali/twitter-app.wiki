@@ -46,6 +46,6 @@ make run-all
 
 ### URLs de los serivicios
 Después de ejecutar make run-all, los servicios estarán disponibles en:
-- **User Service**: http://localhost:8080
-- **Tweet Service**: http://localhost:8081  
-- **Timeline Service**: http://localhost:8082
+- **User Service**: http://localhost:8080/swagger/index.html
+- **Tweet Service**: http://localhost:8081/swagger/index.html  
+- **Timeline Service**: http://localhost:8082/swagger/index.html
