@@ -4,7 +4,7 @@ Para facilitar la evaluación de este desafío, les sugiero seguir el orden de l
 
 ### 🔗 Navegación sugerida:
 
-1. 👉 [1. Inicio](https://github.com/lisandropascuali/twitter-app/wiki/1_Home)  
+1. 👉 [1. Home](https://github.com/lisandropascuali/twitter-app/wiki/1_Home)  
    Introducción general al desafío, objetivos y enfoque adoptado.
 
 2. 👉 [2. Supuestos del negocio](https://github.com/lisandropascuali/twitter-app/wiki/2_Supuestos-del-negocio)  
