@@ -16,7 +16,10 @@ Para facilitar la evaluación de este desafío, les sugiero seguir el orden de l
 4. 👉 [4. Iniciar la aplicación](https://github.com/lisandropascuali/twitter-app/wiki/4_Iniciar-la-aplicaci%C3%B3n)  
    Pasos para levantar los servicios localmente y ejecutar la aplicación.
 
-5. 👉 [Comentarios para evaluadores](https://github.com/lisandropascuali/twitter-app/wiki/Comentarios-para-evaluadores)  
+5. 👉 [5. Probar la aplicación](https://github.com/lisandropascuali/twitter-app/wiki/Probar-la-aplicación)  
+   Tips para hacer las pruebas de los servicios.
+
+6. 👉 [Comentarios para evaluadores](https://github.com/lisandropascuali/twitter-app/wiki/Comentarios-para-evaluadores)  
    Detalles relevantes sobre el proceso de desarrollo, testing y uso de herramientas.
 
 ---
